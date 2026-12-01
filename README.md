@@ -49,113 +49,16 @@ Works with all Indian universities using the 10-point grading system:
 - **JavaScript** - Vanilla JS (no frameworks)
 - **Vercel** - Hosting and deployment
 
-## 🚀 Getting Started
+<hr>
 
-### Prerequisites
+<p align="center">
+  <a href="https://frozenn.in">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/frozenofcl/Archive/main/frozen-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/frozenofcl/Archive/main/frozen-light.svg">
+      <img alt="Frozen" src="https://raw.githubusercontent.com/frozenofcl/Archive/main/frozen-light.svg">
+    </picture>
+  </a>
+</p>
 
-No prerequisites! Just a web browser.
-
-### Installation
-
-1. **Clone the repository**
-```bash
-git clone https://github.com/Frozen-47/GradeCalculator.git
-```
-
-2. **Navigate to the project**
-```bash
-cd GradeCalculator
-```
-
-3. **Open in browser**
-```bash
-# Simply open index.html in your browser
-# Or use a local server:
-python -m http.server 8000
-```
-
-That's it! No build process, no dependencies, no npm install needed.
-
-## 📂 Project Structure
-
-```
-GradeCalculator/
-├── index.html       # Main HTML file with structure
-├── style.css        # Styles and animations
-├── script.js        # Calculator logic and functionality
-├── sitemap.xml      # SEO sitemap for search engines
-├── robots.txt       # Search engine crawling rules
-├── image.png        # Favicon and preview image
-├── LICENSE          # MIT License
-└── README.md        # This file
-```
-
-## 💡 How It Works
-
-### GPA Calculation Formula
-```
-GPA = (Σ(Credit × Grade Point)) / (Σ Credits)
-```
-
-### Grade Point Scale
-| Grade | Points | Description |
-|-------|--------|-------------|
-| O     | 10     | Outstanding |
-| A+    | 9      | Excellent   |
-| A     | 8      | Very Good   |
-| B+    | 7      | Good        |
-| B     | 6      | Above Average |
-| C     | 5      | Average     |
-| RA/SA/W | 0    | Fail/Withdrawn |
-
-## 🤝 Contributing
-
-Contributions are what make the open-source community amazing! Any contributions you make are **greatly appreciated**.
-
-1. Fork the Project
-2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the Branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-## 🐛 Bug Reports & Feature Requests
-
-Found a bug or have a feature idea? [Open an issue](https://github.com/Frozen-47/GradeCalculator/issues)!
-
-## 📝 Roadmap
-
-- [x] Basic GPA calculator
-- [x] CGPA tracker
-- [x] GPA to CGPA converter
-- [ ] Percentage to GPA converter
-- [ ] Expected CGPA predictor
-- [ ] Grade trend graphs
-- [ ] Download/Print results
-- [ ] Multiple grading systems (4.0 scale, etc.)
-- [ ] Dark/Light theme toggle
-
-## 📧 Contact
-
-**Sabareesh**
-
-- Discord: [Sabareesh](https://discord.com/users/1272910357517701147)
-- GitHub: [@Frozen-47](https://github.com/Frozen-47)
-- Project Link: [https://github.com/Frozen-47/GradeCalculator](https://github.com/Frozen-47/GradeCalculator)
-
-## ⭐ Show Your Support
-
-Give a ⭐ if this project helped you!
-
-## 📄 License
-
-Distributed under the MIT License. See `LICENSE` for more information.
-
----
-
-<div align="center">
-
-**Made with ❤️ by [Sabareesh](https://github.com/Frozen-47)**
-
-[⬆ Back to Top](#-gpa--cgpa-calculator)
-
-</div>
+<hr>
